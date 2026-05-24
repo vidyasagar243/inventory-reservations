@@ -6,7 +6,7 @@ Production-style implementation of an inventory reservation flow with concurrenc
 
 Add your deployed URL here after deploying to Vercel:
 
-- APP_URL: https://your-app.vercel.app
+- APP_URL: https://inventory-reservations-sigma.vercel.app
 
 ## Stack
 
